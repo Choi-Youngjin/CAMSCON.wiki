@@ -10,7 +10,7 @@
 
 ***
 
-**loginFlow** : 이메일, 페이스북 로그인 플로우 수정
+**loginFlow** : 이메일, 페이스북 로그인 플로우 수정(xnickname rebase)
 - Nickname column에서 unique 제거
 - user table에 enum(email, facebook) column 추가하여 이메일로 회원가입 시나 페이스북 첫 로그인 시에 적용
 - 이미 user table에 존재하는 row는 artisan command를 이용하여 enum에 정보 입력
