@@ -1,3 +1,6 @@
+campusname : Campus Dropdown의 순서 지정을 코드 안에서 할 수 있도록 includes.campus-name.blade 추가, master.blade 변경
+
+
 xnickname : 사용할 수 없는 닉네임으로 회원가입 할 수 없도록 변경.
 - Migration 및 Seeder 변경, UserController@signupUser 변경
 
