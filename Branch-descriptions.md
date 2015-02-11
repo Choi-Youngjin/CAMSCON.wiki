@@ -1,2 +1,11 @@
 xnickname : 사용할 수 없는 닉네임으로 회원가입 할 수 없도록 변경.
 - Migration 및 Seeder 변경, UserController@signupUser 변경
+
+
+loginFlow : 이메일, 페이스북 로그인 플로우 수정
+- Nickname column에서 unique 제거
+- user table에 enum(email, facebook) column 추가하여 이메일로 회원가입 시나 페이스북 첫 로그인 시에 적용
+- 이미 user table에 존재하는 row는 artisan command를 이용하여 enum에 정보 입력
+- 위에서 언급한 command에 email, facebook이 연동되어 있는 user에 한해서 enum을 null로 입력하여 따로 관리하도록 함
+- profile의 자기소개 수정 일부
+- 위의 변화에 따라 DB Save 부분에 변화가 생김
