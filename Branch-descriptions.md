@@ -13,3 +13,8 @@ loginFlow : 이메일, 페이스북 로그인 플로우 수정
 - 위에서 언급한 command에 email, facebook이 연동되어 있는 user에 한해서 enum을 null로 입력하여 따로 관리하도록 함
 - profile의 자기소개 수정 일부
 - 위의 변화에 따라 DB Save 부분에 변화가 생김
+
+
+draftCleaner : street_snaps table에서 draft를 하루에 한번 20개씩 삭제함 (오전 4시)
+- Dispatcher Composer를 설치하여 ScheduledCommand를 만들어 Scheduling
+
