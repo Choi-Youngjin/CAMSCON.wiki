@@ -18,3 +18,5 @@ loginFlow : 이메일, 페이스북 로그인 플로우 수정
 draftCleaner : street_snaps table에서 draft를 하루에 한번 20개씩 삭제함 (오전 4시)
 - Dispatcher Composer를 설치하여 ScheduledCommand를 만들어 Scheduling
 
+
+pictorialModify : pictorial의 순서를 재설정하는 command 추가
