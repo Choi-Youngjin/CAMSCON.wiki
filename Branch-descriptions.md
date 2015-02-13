@@ -28,3 +28,9 @@
 
 
 **pictorialModify** : pictorial의 순서를 재설정하는 command 추가
+
+***
+
+
+**snapjpg** : StreetSnapEditController에 jpg사진만 업로드하는 validationRules 추가
+- public/admin-assets/street-snap/editor.379522f6e3.js에 jpeg가 아닌 다른 파일을 업로드할 경우 나타낼 메시지 추가
